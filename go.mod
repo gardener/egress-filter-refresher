@@ -3,7 +3,7 @@ module github.com/gardener/egress-filter-refresher
 go 1.26.7
 
 require (
-	github.com/onsi/ginkgo/v2 v2.38.0
+	github.com/onsi/ginkgo/v2 v2.39.0
 	github.com/onsi/gomega v1.46.0
 	golang.org/x/tools v0.54.0
 )
